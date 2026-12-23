@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Антична культура — Презентація</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <base target="_blank">
+</head>
+
+<body>
+
+    <!-- Декоративний фон -->
+    <div class="bg-marble"></div>
+    <div class="bg-vignette"></div>
+
+    <!-- Прогрес -->
+    <div class="progress">
+        <div class="progress__bar" id="progressBar"></div>
+    </div>
+
+    <!-- Логотип-напис -->
+    <div class="brand">ΑΝΤΙΚΗ ΠΟΛΙΣ</div>
+
+    <!-- Навігація -->
+    <nav class="dots" id="dots"></nav>
+
+    <div class="controls-hint">← → або прокручуйте · <span id="counter">1 / 7</span></div>
+
+    <main class="deck" id="deck">
+
+        <!-- СЛАЙД 1: Титульний -->
+        <section class="slide slide--hero" data-title="Титул">
+            <div class="slide__inner">
+                <p class="hero__eyebrow">Семінарське заняття №3 · Культурологія</p>
+                <div class="hero__ornament">❦</div>
+                <h1 class="hero__title">Антична<br>культура</h1>
+                <p class="hero__subtitle">Логос · Чуттєвість · Гармонія</p>
+                <p class="hero__meta">Стародавня Греція та Рим — колиска європейської цивілізації</p>
+                <div class="hero__scroll">Почати подорож <span>↓</span></div>
+            </div>
+            <div class="hero__columns">
+                <div class="column"></div>
+                <div class="column"></div>
+                <div class="column"></div>
+            </div>
+        </section>
+
+        <!-- СЛАЙД 2: Загальна характеристика -->
+        <section class="slide slide--light" data-title="Епохи">
+            <div class="slide__inner slide__inner--split">
+                <div class="slide__text">
+                    <span class="kicker">01 · Хронологія</span>
+                    <h2>Три тисячоліття<br>в одному диханні</h2>
+                    <p class="lead">Античність охоплює період від <strong>мінойської цивілізації Криту</strong> у
+                        III–II тисячоліттях до н.е. до <strong>падіння Римської імперії в 476 році н.е.</strong>
+                    </p>
+                    <ul class="timeline">
+                        <li><b>Еллінська доба</b> — міфи, гомерівський епос, перші поліси</li>
+                        <li><b>Архаїчна доба (VIII–VI ст. до н.е.)</b> — народження філософії</li>
+                        <li><b>Класична доба (V–IV ст. до н.е.)</b> — «зоряний час» Еллади</li>
+                        <li><b>Еллінізм (IV–I ст. до н.е.)</b> — космополітизм та індивідуалізм</li>
+                        <li><b>Римська доба</b> — право, інженерія, імперська культура</li>
+                    </ul>
+                </div>
+                <div class="slide__art">
+                    <div class="coin">
+                        <div class="coin__inner">
+                            <span class="coin__greek">Ω</span>
+                            <span class="coin__label">Афіни<br>VI ст. до н.е.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЛАЙД 3: Логос -->
+        <section class="slide slide--dark" data-title="Логос">
+            <div class="slide__inner slide__inner--center">
+                <span class="kicker kicker--gold">02 · ЛОГОС</span>
+                <h2 class="big-word">λόγος</h2>
+                <p class="quote">«Все тече, все змінюється» — Геракліт</p>
+                <div class="cards cards--three">
+                    <div class="card">
+                        <h3>Філософія</h3>
+                        <p>Від міфу — до розуму. Фалес, Геракліт, Парменід, Демокріт: перша спроба пояснити світ без
+                            богів.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Наука</h3>
+                        <p>Теорема Піфагора, «Начала» Евкліда, закони Архімеда, «Історія» Геродота — народження історії
+                            як науки.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Політика</h3>
+                        <p>Розум як підстава політики: афінська демократія Перикла будувалась на лозунгу «Править той,
+                            хто розуміє».</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЛАЙД 4: Чуттєвість -->
+        <section class="slide slide--light" data-title="Чуттєвість">
+            <div class="slide__inner slide__inner--split slide__inner--reverse">
+                <div class="slide__text">
+                    <span class="kicker">03 · Чуттєвість</span>
+                    <h2>Культ тіла<br>та краси</h2>
+                    <p class="lead">Для греків людина — «міра всіх речей» (Протагор). Тіло — храм душі, тому спорт,
+                        олімпійські ігри та мистецтво становлять єдиний культ краси.</p>
+                    <div class="facts">
+                        <div class="fact"><span class="fact__num">776</span><span class="fact__txt">до н.е. — перші
+                                Олімпійські ігри</span></div>
+                        <div class="fact"><span class="fact__num">V ст.</span><span class="fact__txt">до н.е. — розквіт
+                                монументальної скульптури</span></div>
+                        <div class="fact"><span class="fact__num">3</span><span class="fact__txt">стилі ордерів:
+                                доричний, іонічний, коринфський</span></div>
+                    </div>
+                </div>
+                <div class="slide__art slide__art--sculpture">
+                    <div class="silhouette">
+                        <div class="silhouette__head"></div>
+                        <div class="silhouette__body"></div>
+                        <div class="silhouette__base"></div>
+                    </div>
+                    <p class="art-caption">«Дискобол» Мирона · копія римської доби</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЛАЙД 5: Гармонія -->
+        <section class="slide slide--light" data-title="Гармонія">
+            <div class="slide__inner slide__inner--center">
+                <span class="kicker">04 · Гармонія</span>
+                <h2>Космос людини<br>і поліса</h2>
+                <p class="lead">Античний ідеал — <em>kalokagathia</em>: єдність прекрасного (kalos) і благородного
+                    (agathos). Гармонія частин створює досконалість цілого.</p>
+                <div class="triad">
+                    <div class="triad__item">
+                        <div class="triad__icon">🏛</div>
+                        <h3>Архітектура</h3>
+                        <p>Парфенон вирізняється чіткими пропорціями й відтворює античний порядок космосу.</p>
+                    </div>
+                    <div class="triad__item">
+                        <div class="triad__icon">🎭</div>
+                        <h3>Театр</h3>
+                        <p>Трагедії Софокла та Евріпіда вчили міри — однієї з головних античних чеснот.</p>
+                    </div>
+                    <div class="triad__item">
+                        <div class="triad__icon">⚖</div>
+                        <h3>Поліс</h3>
+                        <p>Афіни Перикла — перше місто світового значення, що перейняло естафету від шумерів.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЛАЙД 6: Рим -->
+        <section class="slide slide--dark slide--rome" data-title="Рим">
+            <div class="slide__inner slide__inner--split">
+                <div class="slide__text">
+                    <span class="kicker kicker--gold">05 · Спадкоємність</span>
+                    <h2>Roma caput mundi</h2>
+                    <p class="lead">Рим не знищив Елладу — він засвоїв її спадщину. «Полонена Греція полонила свого варварського
+                        завойовника» (Горацій).</p>
+                    <ul class="feature-list">
+                        <li><b>Римське право</b> — jus civile, що стало фундаментом усіх європейських правових систем
+                        </li>
+                        <li><b>Інженерія</b> — акведуки, дороги, бетон, арки та куполи (Пантеон)</li>
+                        <li><b>Мова</b> — латина, з якої виросли романські мови та правова термінологія</li>
+                        <li><b>Література</b> — Вергілій, Овідій, Горацій, Ораторське мистецтво Цицерона</li>
+                    </ul>
+                </div>
+                <div class="slide__art slide__art--rome">
+                    <div class="arch">
+                        <div class="arch__top"></div>
+                        <div class="arch__pillars"><span></span><span></span></div>
+                        <div class="arch__base"></div>
+                    </div>
+                    <p class="art-caption">Тріумфальна арка · символ імперії</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЛАЙД 7: Висновки -->
+        <section class="slide slide--final" data-title="Висновки">
+            <div class="slide__inner slide__inner--center">
+                <span class="kicker">06 · Спадщина</span>
+                <h2>Чому античність —<br>це ми</h2>
+                <div class="cards cards--three">
+                    <div class="card card--final">
+                        <h3>Ренесанс</h3>
+                        <p>«Відродження» було поверненням до античних зразків мистецтва та науки.</p>
+                    </div>
+                    <div class="card card--final">
+                        <h3>Просвітництво</h3>
+                        <p>Раціоналізм XVIII століття спирався на грецький логос і римське право.</p>
+                    </div>
+                    <div class="card card--final">
+                        <h3>Сьогодні</h3>
+                        <p>Демократія, Олімпіади, театри, університети, архітектурні ордери — усе з античності.</p>
+                    </div>
+                </div>
+                <p class="final-quote">«Пізнай самого себе» — надпис на храмі в Дельфах</p>
+                <p class="final-thanks">Дякую за увагу!</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
